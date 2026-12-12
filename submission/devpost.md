@@ -1,6 +1,6 @@
 # Devpost submission copy
 
-Paste these into the Devpost form. Replace `https://github.com/umar-akhtar-designer/smogcast` and `https://umar-akhtar-designer.github.io/smogcast/`.
+Paste these into the Devpost form. Repository and demo links are already filled in below.
 
 ---
 
