@@ -2,10 +2,10 @@
 
 ### A 48-hour PM2.5 forecast and episode-typing system for central Punjab
 
-**Track:** Machine Learning & AI
-**Event:** Global AI & Robotics Hackathon 2026
-**Team:** *[your name / team]*
-**Code:** `smogcast/` — every number in this report is reproduced by `python src/summarize.py`
+**Track:** Machine Learning & AI  
+**Event:** Global AI & Robotics Hackathon 2026  
+**Team:** *[your name / team]*  
+**Code:** https://github.com/umar-akhtar-designer/smogcast — every number in this report is reproduced by `python src/summarize.py`
 
 ---
 
