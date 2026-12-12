@@ -1,0 +1,135 @@
+{
+  "method": "OpenAQ v3 hourly PM2.5 -> local daily means",
+  "stations": {
+    "25135": {
+      "label": "US Diplomatic Post, Lahore",
+      "kind": "reference (BAM)",
+      "city": "Lahore",
+      "sensor_id": 25135,
+      "first_day": "2024-01-01",
+      "last_day": "2025-02-17",
+      "all": {
+        "n": 311,
+        "pearson_r": 0.847,
+        "bias_station_minus_cams": 78.3,
+        "rmse": 108.7,
+        "slope_station_on_cams": 1.878,
+        "intercept": 4.8,
+        "mean_cams": 83.7,
+        "mean_station": 162.1
+      },
+      "train_period": {
+        "n": 311,
+        "pearson_r": 0.847,
+        "bias_station_minus_cams": 78.3,
+        "rmse": 108.7,
+        "slope_station_on_cams": 1.878,
+        "intercept": 4.8,
+        "mean_cams": 83.7,
+        "mean_station": 162.1
+      },
+      "test_2026": {
+        "n": 0
+      },
+      "winter": {
+        "n": 150,
+        "pearson_r": 0.735,
+        "bias_station_minus_cams": 125.5,
+        "rmse": 145.5,
+        "slope_station_on_cams": 1.489,
+        "intercept": 66.8,
+        "mean_cams": 120.0,
+        "mean_station": 245.5
+      }
+    },
+    "14671505": {
+      "label": "EPD: University of Central Punjab",
+      "kind": "low-cost (EPD)",
+      "city": "Lahore",
+      "sensor_id": 14671505,
+      "first_day": "2025-11-19",
+      "last_day": "2026-12-04",
+      "all": {
+        "n": 369,
+        "pearson_r": 0.723,
+        "bias_station_minus_cams": 9.1,
+        "rmse": 42.0,
+        "slope_station_on_cams": 0.898,
+        "intercept": 17.1,
+        "mean_cams": 78.5,
+        "mean_station": 87.6
+      },
+      "train_period": {
+        "n": 41,
+        "pearson_r": 0.618,
+        "bias_station_minus_cams": 34.2,
+        "rmse": 45.5,
+        "slope_station_on_cams": 0.664,
+        "intercept": 75.1,
+        "mean_cams": 121.4,
+        "mean_station": 155.7
+      },
+      "test_2026": {
+        "n": 328,
+        "pearson_r": 0.689,
+        "bias_station_minus_cams": 6.0,
+        "rmse": 41.5,
+        "slope_station_on_cams": 0.829,
+        "intercept": 18.5,
+        "mean_cams": 73.1,
+        "mean_station": 79.1
+      },
+      "winter": {
+        "n": 134,
+        "pearson_r": 0.426,
+        "bias_station_minus_cams": 21.5,
+        "rmse": 61.7,
+        "slope_station_on_cams": 0.494,
+        "intercept": 83.3,
+        "mean_cams": 122.0,
+        "mean_station": 143.5
+      }
+    },
+    "14686631": {
+      "label": "EPD: Samanabad",
+      "kind": "low-cost (EPD)",
+      "city": "Lahore",
+      "sensor_id": 14686631,
+      "first_day": "2026-02-04",
+      "last_day": "2026-11-23",
+      "all": {
+        "n": 66,
+        "pearson_r": 0.824,
+        "bias_station_minus_cams": 76.7,
+        "rmse": 111.3,
+        "slope_station_on_cams": 2.517,
+        "intercept": -38.4,
+        "mean_cams": 75.9,
+        "mean_station": 152.6
+      },
+      "train_period": {
+        "n": 0
+      },
+      "test_2026": {
+        "n": 66,
+        "pearson_r": 0.824,
+        "bias_station_minus_cams": 76.7,
+        "rmse": 111.3,
+        "slope_station_on_cams": 2.517,
+        "intercept": -38.4,
+        "mean_cams": 75.9,
+        "mean_station": 152.6
+      },
+      "winter": {
+        "n": 24,
+        "pearson_r": 0.615,
+        "bias_station_minus_cams": 156.9,
+        "rmse": 166.2,
+        "slope_station_on_cams": 1.21,
+        "intercept": 134.8,
+        "mean_cams": 105.1,
+        "mean_station": 262.0
+      }
+    }
+  }
+}

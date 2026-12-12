@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmogCast — 48h PM2.5 forecast &amp; episode typing for Punjab</title>
+<style>
+  :root{
+    --ink:#12161c; --muted:#5b6774; --line:#e3e7ec; --bg:#fbfcfd;
+    --blue:#1266c9; --red:#b23a48; --amber:#b07b12; --card:#fff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;
+       color:var(--ink);background:var(--bg)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:56px 0 28px;border-bottom:1px solid var(--line)}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  h1{font-size:40px;line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+  h1 span{color:var(--blue)}
+  .lede{font-size:18px;color:var(--muted);max-width:70ch}
+  section{padding:38px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+     margin:0 0 18px;font-weight:600}
+  .grid{display:grid;gap:14px}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:760px){.g4,.g2{grid-template-columns:1fr 1fr}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stat b{display:block;font-size:26px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .stat small{color:var(--muted);font-size:12.5px;display:block;margin-top:2px}
+  .stat .good{color:var(--blue)}
+  figure{margin:0}
+  img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+  figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card);
+        border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+  tr:last-child td{border-bottom:0}
+  td.num{font-variant-numeric:tabular-nums;text-align:right}
+  .win{color:var(--blue);font-weight:600}
+  code{background:#eef2f7;padding:1px 5px;border-radius:4px;font-size:13px}
+  .note{border-left:3px solid var(--red);padding:6px 0 6px 14px;color:var(--muted);font-size:14.5px}
+  footer{padding:30px 0 60px;color:var(--muted);font-size:13px}
+  .pill{display:inline-block;font-size:12px;padding:3px 9px;border-radius:99px;
+        background:#eaf1fb;color:var(--blue);margin-right:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Global AI &amp; Robotics Hackathon 2026 · Machine Learning &amp; AI</div>
+  <h1>SmogCast: a 48-hour PM2.5 forecast that <span>tells you what kind of episode is coming</span></h1>
+  <p class="lede">Central Punjab's smog is not one problem. Some days it is crop-residue and solid-fuel
+  combustion; some days the air is simply trapped. SmogCast forecasts PM2.5 24–48 hours ahead for
+  four cities, ships a calibrated uncertainty band instead of a single number, and types each day's
+  episode so the response can be specific.</p>
+  <p style="margin-top:18px">
+    <span class="pill">4 cities</span><span class="pill">3 years of open data</span>
+    <span class="pill">unseen-year validation</span><span class="pill">no API keys</span>
+  </p>
+</header>
+
+<section>
+  <h2>Headline results — 2026, never used in training</h2>
+  <div class="grid g4">
+    <div class="stat"><b class="good">+7.5%</b><small>24h RMSE better than persistence (20.7 vs 22.4)</small></div>
+    <div class="stat"><b class="good">+12.0%</b><small>48h RMSE better than persistence (26.5 vs 30.2)</small></div>
+    <div class="stat"><b class="good">90.6%</b><small>of smog episodes caught by the upper band, 4.5% false alarms</small></div>
+    <div class="stat"><b>76%</b><small>of days inside the 10–90% band (nominal 80%)</small></div>
+  </div>
+  <p style="font-size:13.5px;color:var(--muted);margin-top:14px">
+    These four numbers are measured against the CAMS reanalysis field the model forecasts.
+    The section <em>tested against real instruments</em> below reports the independent
+    monitor check — where the gain is smaller, and we say so.</p>
+</section>
+
+<section>
+  <h2>Tested against real instruments, not just the reanalysis</h2>
+  <div class="grid g2" style="align-items:start">
+    <figure>
+      <img src="figures/fig5_validation.png" alt="Reanalysis and forecast versus ground monitors">
+      <figcaption>Left: the reanalysis against three Lahore monitors. Right: the 2026
+      forecast against the EPD station that reports through the test year.</figcaption>
+    </figure>
+    <div>
+      <table>
+        <thead><tr><th>Monitor</th><th class="num">r</th><th class="num">bias</th></tr></thead>
+        <tbody>
+          <tr><td>US Diplomatic Post (BAM)</td><td class="num">0.85</td><td class="num">+78</td></tr>
+          <tr><td>EPD: Univ. of Central Punjab</td><td class="num">0.72</td><td class="num">+9</td></tr>
+          <tr><td>EPD: Samanabad</td><td class="num">0.82</td><td class="num">+77</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:14px;color:var(--muted);margin-top:14px">
+      The pattern transfers (r = 0.72–0.85). The absolute level does not: CAMS is a 44 km
+      grid cell, monitors are points, and the monitors disagree with each other by 70 µg/m³
+      — so we refuse to publish a single correction factor.</p>
+      <p style="font-size:14px;color:var(--muted)">
+      Against ground truth on 328 overlapping days the gain over persistence is
+      <strong>+2.9%</strong>, not +7.5%. We report both.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Forecast vs observed, Lahore 2026</h2>
+  <figure>
+    <img src="figures/fig1_forecast.png" alt="Forecast vs observed PM2.5 for Lahore in 2026">
+    <figcaption>The model follows the seasonal envelope and the multi-day build-ups;
+    the shaded band widens exactly where it should — during unstable transition days.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Skill against the honest baseline</h2>
+  <div class="grid g2">
+    <figure>
+      <img src="figures/fig2_skill.png" alt="RMSE by model and horizon">
+      <figcaption>Same features, same split. The baseline everyone forgets to beat is
+      <em>persistence</em>, not a linear model.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/fig3_alerts.png" alt="Alert performance and band coverage">
+      <figcaption>Left: the upper band as an early-warning signal. Right: how often
+      reality lands inside the band, by month.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Not all smog days are the same</h2>
+  <figure>
+    <img src="figures/fig4_episodes.png" alt="Episode typing">
+    <figcaption>Of the 117 city-days above 150 µg/m³ in 2026: <strong>72.6%</strong> carry a
+    combustion fingerprint, <strong>24.8%</strong> are pure stagnation, and none are dust-driven.
+    That is a policy statement, not just a chart.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Results table</h2>
+  <table>
+    <thead><tr><th>Model</th><th class="num">24h RMSE</th><th class="num">vs persistence</th>
+      <th class="num">48h RMSE</th><th class="num">vs persistence</th></tr></thead>
+    <tbody>
+      <tr><td>Persistence (tomorrow = today)</td><td class="num">22.36</td><td class="num">—</td>
+          <td class="num">30.17</td><td class="num">—</td></tr>
+      <tr><td>Monthly climatology</td><td class="num">32.06</td><td class="num">−43.4%</td>
+          <td class="num">32.45</td><td class="num">−7.6%</td></tr>
+      <tr><td>Ridge regression</td><td class="num">21.09</td><td class="num">+5.7%</td>
+          <td class="num">27.72</td><td class="num">+8.1%</td></tr>
+      <tr><td>GBM on residual change</td><td class="num">21.06</td><td class="num">+5.8%</td>
+          <td class="num">27.24</td><td class="num">+9.7%</td></tr>
+      <tr><td class="win">Blend (shipped, 24h)</td><td class="num win">20.67</td><td class="num win">+7.5%</td>
+          <td class="num">27.0</td><td class="num">+10.5%</td></tr>
+      <tr><td class="win">Stacked (shipped, 48h)</td><td class="num">20.9</td><td class="num">+6.7%</td>
+          <td class="num win">26.54</td><td class="num win">+12.0%</td></tr>
+    </tbody>
+  </table>
+  <p class="note" style="margin-top:18px">We under-predict the worst days: mean bias on
+  episode days is −28.7 µg/m³. That is why the product ships a band and an alert threshold
+  rather than a single number, and the report says so plainly.</p>
+</section>
+
+<section>
+  <h2>Reproduce it</h2>
+  <p><code>python src/fetch_data.py &amp;&amp; python src/build_dataset.py &amp;&amp; python src/train.py
+  &amp;&amp; python src/attribution.py &amp;&amp; python src/make_figures.py</code></p>
+  <p>Data: Open-Meteo CAMS air-quality reanalysis + ERA5 weather. No key, no cost, no GPU.
+  Test period is 2026 — a full year held out from training.</p>
+</section>
+
+<footer>
+  SmogCast · built for the Global AI &amp; Robotics Hackathon 2026 ·
+  data © Open-Meteo / CAMS / ECMWF
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+{
+  "note": "diagnostic indicators, not a CMB source apportionment",
+  "ratio_baselines_clean_months": {
+    "months": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9
+    ],
+    "co_no2": {
+      "Faisalabad": 26.06,
+      "Gujranwala": 30.34,
+      "Lahore": 26.34,
+      "Multan": 34.54
+    },
+    "so2_no2": {
+      "Faisalabad": 0.39,
+      "Gujranwala": 0.67,
+      "Lahore": 0.41,
+      "Multan": 0.6
+    }
+  },
+  "episode_types_2026_all_days": {
+    "dust": 738,
+    "biomass_combustion": 299,
+    "mixed": 209,
+    "stagnation": 110
+  },
+  "episode_types_2026_share_pct": {
+    "dust": 54.4,
+    "biomass_combustion": 22.1,
+    "mixed": 15.4,
+    "stagnation": 8.1
+  },
+  "episode_types_2026_days_pm25_ge_150": {
+    "biomass_combustion": 85,
+    "stagnation": 29,
+    "mixed": 3
+  },
+  "episode_types_2026_days_pm25_ge_150_share_pct": {
+    "biomass_combustion": 72.6,
+    "stagnation": 24.8,
+    "mixed": 2.6
+  },
+  "top_10_episodes_2026": [
+    {
+      "date": "2026-11-30",
+      "city": "Faisalabad",
+      "pm2_5": 326.09999999999997,
+      "dust_share": 0.6,
+      "biomass_index": 1.07,
+      "industry_index": 1.07,
+      "wind_speed_10m": 2.0,
+      "episode_type": "stagnation"
+    },
+    {
+      "date": "2026-12-01",
+      "city": "Faisalabad",
+      "pm2_5": 288.9291666666667,
+      "dust_share": 0.5,
+      "biomass_index": 1.27,
+      "industry_index": 1.05,
+      "wind_speed_10m": 1.9,
+      "episode_type": "biomass_combustion"
+    },
+    {
+      "date": "2026-01-20",
+      "city": "Faisalabad",
+      "pm2_5": 283.59999999999997,
+      "dust_share": 2.0,
+      "biomass_index": 1.8,
+      "industry_index": 1.26,
+      "wind_speed_10m": 2.0,
+      "episode_type": "biomass_combustion"
+    },
+    {
+      "date": "2026-12-03",
+      "city": "Faisalabad",
+      "pm2_5": 274.0208333333333,
+      "dust_share": 0.4,
+      "biomass_index": 1.17,
+      "industry_index": 1.32,
+      "wind_speed_10m": 2.7,
+      "episode_type": "biomass_combustion"
+    },
+    {
+      "date": "2026-12-02",
+      "city": "Faisalabad",
+      "pm2_5": 267.27500000000003,
+      "dust_share": 0.4,
+      "biomass_index": 1.12,
+      "industry_index": 1.11,
+      "wind_speed_10m": 2.9,
+      "episode_type": "stagnation"
+    },
+    {
+      "date": "2026-01-19",
+      "city": "Faisalabad",
+      "pm2_5": 260.5708333333333,
+      "dust_share": 1.5,
+      "biomass_index": 1.68,
+      "industry_index": 1.36,
+      "wind_speed_10m": 2.9,
+      "episode_type": "biomass_combustion"
+    },
+    {
+      "date": "2026-01-05",
+      "city": "Faisalabad",
+      "pm2_5": 254.47916666666663,
+      "dust_share": 4.8,
+      "biomass_index": 1.11,
+      "industry_index": 1.25,
+      "wind_speed_10m": 4.2,
+      "episode_type": "stagnation"
+    },
+    {
+      "date": "2026-01-16",
+      "city": "Lahore",
+      "pm2_5": 253.65,
+      "dust_share": 2.0,
+      "biomass_index": 1.47,
+      "industry_index": 1.18,
+      "wind_speed_10m": 2.8,
+      "episode_type": "biomass_combustion"
+    },
+    {
+      "date": "2026-01-18",
+      "city": "Faisalabad",
+      "pm2_5": 252.7875,
+      "dust_share": 3.2,
+      "biomass_index": 1.53,
+      "industry_index": 1.22,
+      "wind_speed_10m": 2.2,
+      "episode_type": "biomass_combustion"
+    },
+    {
+      "date": "2026-11-29",
+      "city": "Faisalabad",
+      "pm2_5": 250.85833333333335,
+      "dust_share": 1.0,
+      "biomass_index": 0.97,
+      "industry_index": 1.23,
+      "wind_speed_10m": 3.9,
+      "episode_type": "stagnation"
+    }
+  ],
+  "biomass_index_by_month_2026": {
+    "1": 1.51,
+    "2": 1.16,
+    "3": 1.15,
+    "4": 1.02,
+    "5": 0.88,
+    "6": 0.78,
+    "7": 1.01,
+    "8": 0.94,
+    "9": 0.86,
+    "10": 0.96,
+    "11": 1.06,
+    "12": 1.39
+  }
+}
