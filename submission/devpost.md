@@ -1,6 +1,6 @@
 # Devpost submission copy
 
-Paste these into the Devpost form. Replace `[REPO_URL]` and `[DEMO_URL]`.
+Paste these into the Devpost form. Replace `https://github.com/umar-akhtar-designer/smogcast` and `https://umar-akhtar-designer.github.io/smogcast/`.
 
 ---
 
@@ -91,6 +91,6 @@ Python, pandas, scikit-learn, scipy, matplotlib, FastAPI, Open-Meteo (CAMS + ERA
 
 ## Links
 
-- Code: `[REPO_URL]`
+- Code: `https://github.com/umar-akhtar-designer/smogcast`
 - Report: `REPORT.md` in the repo
-- Dashboard: `[DEMO_URL]` (or open `index.html` locally)
+- Dashboard: `https://umar-akhtar-designer.github.io/smogcast/` (or open `index.html` locally)
