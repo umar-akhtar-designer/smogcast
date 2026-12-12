@@ -8,7 +8,7 @@ Deadline: **13 Dec 2026, 12:00 pm (GMT+5)**. Submitted after that = not judged.
       (rules allow one domain per team).
 - [ ] Confirm the required submission format on the Devpost page (Solution Report, PDF or
       linked doc — check the exact field).
-- [ ] Replace `[your name / team]` in `REPORT.md`.
+- [x] Author name set to Umar Akhtar in `REPORT.md`.
 - [ ] Export `REPORT.md` to PDF (GitHub → open file → print, or `pandoc REPORT.md -o report.pdf`).
 - [ ] Push the repo to GitHub and confirm it is **public**.
 - [ ] Replace `[REPO_URL]` in `submission/devpost.md` with the real link.

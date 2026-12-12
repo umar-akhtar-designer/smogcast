@@ -4,7 +4,7 @@
 
 **Track:** Machine Learning & AI  
 **Event:** Global AI & Robotics Hackathon 2026  
-**Team:** *[your name / team]*  
+**Team:** Umar Akhtar (solo)  
 **Code:** https://github.com/umar-akhtar-designer/smogcast — every number in this report is reproduced by `python src/summarize.py`
 
 ---
