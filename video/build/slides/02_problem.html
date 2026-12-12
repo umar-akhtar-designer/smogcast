@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset='utf-8'><style>
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  background: #fbfcfd; color: #12161c; padding: 96px 110px 130px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.kicker { font-size: 17px; letter-spacing: .16em; text-transform: uppercase;
+          color: #5b6774; font-weight: 600; }
+h1 { font-size: 92px; line-height: 1.04; letter-spacing: -.03em; margin: 22px 0 20px; }
+h1 span { color: #1266c9; }
+.sub { font-size: 30px; line-height: 1.45; color: #5b6774; max-width: 1280px; }
+.foot { position: absolute; left: 110px; right: 110px; bottom: 72px;
+        padding-top: 22px; border-top: 1px solid #e3e7ec;
+        font-size: 22px; color: #5b6774; display: flex; justify-content: space-between; }
+.foot b { color: #12161c; font-weight: 600; }
+.big { font-size: 150px; font-weight: 700; letter-spacing: -.04em; line-height: 1; color: #12161c; }
+.big small { font-size: 40px; font-weight: 500; letter-spacing: 0; color: #5b6774; display: block;
+             margin-top: 12px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 46px; }
+.card { background: #fff; border: 1px solid #e3e7ec; border-radius: 16px; padding: 30px 28px; }
+.card .n { font-size: 17px; letter-spacing: .14em; color: #1266c9; font-weight: 700; }
+.card h3 { font-size: 30px; margin: 12px 0 10px; letter-spacing: -.01em; }
+.card p { font-size: 21px; line-height: 1.45; color: #5b6774; }
+.bar { display: flex; height: 92px; border-radius: 12px; overflow: hidden; margin-top: 40px;
+       font-size: 25px; font-weight: 600; color: #fff; }
+.bar div { display: flex; align-items: center; justify-content: center; }
+.bar .c1 { background: #b23a48; }
+.bar .c2 { background: #b07b12; }
+.bar .c3 { background: #8b98a6; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; }
+.stat { background: #fff; border: 1px solid #e3e7ec; border-radius: 16px; padding: 24px 26px; }
+.stat b { display: block; font-size: 62px; letter-spacing: -.03em; line-height: 1.05; }
+.stat b.blue { color: #1266c9; }
+.stat span { font-size: 20px; color: #5b6774; display: block; margin-top: 6px; }
+.two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center;
+       margin-top: 34px; }
+.two img, .wide img { width: 100%; border: 1px solid #e3e7ec; border-radius: 12px; background: #fff; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 24px; background: #fff;
+       border: 1px solid #e3e7ec; border-radius: 12px; overflow: hidden; }
+.tbl th, .tbl td { padding: 16px 20px; text-align: left; border-bottom: 1px solid #e3e7ec; }
+.tbl th { font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: #5b6774; }
+.tbl tr:last-child td { border-bottom: 0; }
+.tbl .win { color: #1266c9; font-weight: 700; }
+.note { border-left: 4px solid #b23a48; padding: 8px 0 8px 18px; color: #5b6774;
+        font-size: 23px; line-height: 1.45; margin-top: 30px; }
+</style></head><body>
+        <div class="kicker">The problem</div>
+        <div class="big">117<small>city-days above 150 µg/m³ across four cities in 2026</small></div>
+        <div class="bar">
+          <div class="c1" style="width:72.6%">72.6% combustion</div>
+          <div class="c2" style="width:24.8%">24.8% stagnation</div>
+          <div class="c3" style="width:2.6%"></div>
+        </div>
+        <div class="note">Same air quality reading. Different cause. Different response.</div>
+        </body></html>

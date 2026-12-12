@@ -94,3 +94,12 @@ Python, pandas, scikit-learn, scipy, matplotlib, FastAPI, Open-Meteo (CAMS + ERA
 - Code: `https://github.com/umar-akhtar-designer/smogcast`
 - Report: `REPORT.md` in the repo
 - Dashboard: `https://umar-akhtar-designer.github.io/smogcast/` (or open `index.html` locally)
+
+## Video demo (1 min 55 s)
+
+Uploaded as an **unlisted YouTube** video — paste the link here:
+
+`[YOUTUBE_LINK]`
+
+The rendered file is `submission/SmogCast_Demo.mp4` in the repo, and the narration script
+is `submission/video_script.md` if you want to re-record it in your own voice.

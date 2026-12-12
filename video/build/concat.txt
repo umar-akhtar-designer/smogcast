@@ -1,0 +1,8 @@
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip00.mp4'
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip01.mp4'
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip02.mp4'
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip03.mp4'
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip04.mp4'
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip05.mp4'
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip06.mp4'
+file '/Users/umarakhtar/Documents/Default Project/smogcast/video/build/clip07.mp4'

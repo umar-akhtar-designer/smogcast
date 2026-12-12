@@ -15,6 +15,9 @@ Deadline: **13 Dec 2026, 12:00 pm (GMT+5)**. Submitted after that = not judged.
 - [ ] Decide whether the project is solo or a team; list all members.
 - [ ] Check the originality rule: the work here was produced for this submission. Say so
       explicitly in the "About" text if asked.
+- [ ] Upload `submission/SmogCast_Demo.mp4` (1 min 55 s, 1080p, narrated) to YouTube as
+      **unlisted** unless the hackathon requires a public video, then paste the link into the
+      Devpost video field.
 
 ## Judge-facing quality checks
 
@@ -38,5 +41,6 @@ Deadline: **13 Dec 2026, 12:00 pm (GMT+5)**. Submitted after that = not judged.
 1. Re-run `run_all.sh` once end to end. If it passes, the numbers are current.
 2. PDF the report.
 3. Upload the PDF, paste `devpost.md`, add the repo link.
-4. Screenshot the dashboard (`index.html` in a browser) and add it as the project thumbnail.
-5. Submit, then re-open the submission page and confirm it is listed as submitted.
+4. Upload the demo video to YouTube (unlisted) and paste the link.
+5. Screenshot the dashboard (`index.html` in a browser) and add it as the project thumbnail.
+6. Submit, then re-open the submission page and confirm it is listed as submitted.
